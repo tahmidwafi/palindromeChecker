@@ -1,0 +1,48 @@
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: black;
+}
+
+:root{
+    --bs-indigo: #6610fa;
+}
+
+#container{
+    width: 500px;
+    padding: 40px;
+    background-color: rgb(26, 41, 46);
+}
+
+.text{
+    width: 300px;
+    border-top-left-radius: 50px;
+    border-bottom-left-radius: 50px;
+    border: 2px solid gainsboro;
+}
+
+.btn-primary{
+    height: 43px;
+    width: 85px;
+    border: none;
+    border-top-right-radius: 50px;
+    border-bottom-right-radius: 50px;
+}
+
+.result{
+    width: 90%;
+    height: 50px;
+    color: black;
+    margin-left: 5%;
+    font-weight: bold;
+    text-align: center;
+    background: wheat;
+}
+
+#heading{
+    color: wheat;
+    font-size: 37px;
+}
